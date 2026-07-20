@@ -1,0 +1,31 @@
+export const user = [{
+    id: 1,
+    name: "Ravi",
+    age: 33,
+    email: "ravi@abc.com"
+}, {
+    id: 2,
+    name: "Ramesh",
+    age: 33,
+    email: "ramesh@abc.com"
+}, {
+    id: 3,
+    name: "Naresh",
+    age: 33,
+    email: "naresh@abc.com"
+}, {
+    id: 4,
+    name: "Rani",
+    age: 33,
+    email: "rani@abc.com"
+}, {
+    id: 5,
+    name: "Aman",
+    age: 33,
+    email: "aman@abc.com"
+}, {
+    id: 6,
+    name: "Ravi",
+    age: 33,
+    email: "ravi@abc.com"
+}]
